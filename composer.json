@@ -1,0 +1,27 @@
+{
+    "name": "kuncoro/php-composer",
+    "description": "Belajar PHP Composer",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Kuncoro\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Egha Kuncoro",
+            "email": "eghakuncorozxzxz@gmail.com"
+        }
+    ],
+
+    "require": {
+        "php": ">=8.0",
+        "kuncoro/membuat-library": "2.0.0",
+        "monolog/monolog" : "3.10.0"
+    },
+
+    "scripts": {
+        "jalankan-server" : "php -S localhost:8000",
+        "hello": "echo 'Hello World'"
+    }
+}
